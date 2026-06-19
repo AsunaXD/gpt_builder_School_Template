@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{SCHOOL_NAME}}</title>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header & Navigation -->
+  <header class="animate-fade-in-down">
+    <div class="header-container">
+      <div class="logo-area">
+        {{LOGO_OR_INITIALS}}
+        <span class="school-title">{{SCHOOL_NAME}}</span>
+      </div>
+      <nav>
+        <a href="#presentation">Présentation</a>
+        <a href="#formations">Formations</a>
+        <a href="#admissions">Admissions</a>
+        <a href="#galerie">Galerie</a>
+        <a href="#actualites">Actualités</a>
+        <a href="#contact" class="nav-contact-btn">Nous Contacter</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <span class="badge animate-fade-in-up">{{SCHOOL_TYPE}}</span>
+      <h1 class="animate-fade-in-up delay-1">{{SCHOOL_NAME}}</h1>
+      <p class="hero-tagline animate-fade-in-up delay-2">{{CYCLES}}</p>
+      <div class="hero-actions animate-fade-in-up delay-3">
+        <a href="#presentation" class="btn btn-primary">Découvrir l'établissement</a>
+        {{WHATSAPP_LINK}}
+      </div>
+    </div>
+  </section>
+
+  <!-- Presentation / Stats Section -->
+  <section id="presentation" class="section presentation-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Présentation de l'Établissement</h2>
+        <div class="divider"></div>
+      </div>
+      
+      <div class="presentation-grid">
+        <div class="presentation-text">
+          <p class="school-description">{{DESCRIPTION}}</p>
+          <div class="address-box">
+            <strong>Localisation :</strong> {{ADDRESS}}
+          </div>
+        </div>
+        
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-icon">🎓</div>
+            <h3>{{STUDENT_COUNT}}</h3>
+            <p>Apprenants</p>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon">📚</div>
+            <h3>{{CLASS_COUNT}}</h3>
+            <p>Classes / Filières</p>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon">🏫</div>
+            <h3>{{CAMPUS_COUNT}}</h3>
+            <p>Campus / Sites</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Formations Section -->
+  <section id="formations" class="section alt-section formations-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Nos Programmes & Formations</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="formations-content">
+        <p>{{PROGRAMS_SECTION}}</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Admissions Section -->
+  <section id="admissions" class="section admissions-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Admissions & Inscriptions</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="admissions-grid">
+        <div class="admissions-card">
+          <div class="card-icon">📝</div>
+          <h3>Processus d'inscription</h3>
+          <p>{{ADMISSIONS_TEXT}}</p>
+        </div>
+        <div class="payments-card">
+          <div class="card-icon">💳</div>
+          <h3>Frais & Modalités de Paiement</h3>
+          <p><strong>Frais engagés :</strong> {{FEES}}</p>
+          <p><strong>Modes de paiement acceptés :</strong> {{PAYMENT_MODES}}</p>
+          {{PAYMENT_ONLINE_INFO}}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galerie Section -->
+  <section id="galerie" class="section alt-section galerie-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Galerie Photos</h2>
+        <div class="divider"></div>
+      </div>
+      {{GALLERY_SECTION}}
+    </div>
+  </section>
+
+  <!-- Actualités Section -->
+  <section id="actualites" class="section actualites-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Actualités & Événements</h2>
+        <div class="divider"></div>
+      </div>
+      {{POSTS_SECTION}}
+    </div>
+  </section>
+
+  <!-- Footer / Contact -->
+  <footer id="contact">
+    <div class="footer-container">
+      <div class="footer-info">
+        <h3>{{SCHOOL_NAME}}</h3>
+        <p class="footer-sub">{{SCHOOL_TYPE}} - {{CYCLES}}</p>
+        <div class="footer-contacts">
+          <p>📍 <strong>Adresse :</strong> {{ADDRESS}}</p>
+          <p>📞 <strong>Téléphone :</strong> {{PHONE}}</p>
+          <p>✉️ <strong>E-mail :</strong> {{EMAIL}}</p>
+        </div>
+      </div>
+      <div class="footer-cta">
+        <h4>Besoin d'informations supplémentaires ?</h4>
+        <p>Contactez nos conseillers d'orientation scolaires directement sur WhatsApp pour une réponse rapide.</p>
+        <div class="footer-buttons">
+          {{WHATSAPP_LINK}}
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 {{SCHOOL_NAME}}. Tous droits réservés.</p>
+    </div>
+  </footer>
+</body>
+</html>
